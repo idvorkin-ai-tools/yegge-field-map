@@ -94,3 +94,11 @@ table.cm td.hit{color:var(--ink);font-weight:700;background:rgba(53,207,224,.07)
 table.cm td.bad{color:var(--crit)}
 table.cm tr.sum td,table.cm tr.sum th{border-bottom:none;color:var(--ink)}
 .tbl-note{font-family:"IBM Plex Mono";font-size:11.5px;color:var(--ink-dim);margin:0 0 18px}
+
+/* small screens: the header wraps, a wide table scrolls inside itself, a long code word breaks */
+@media (max-width:1000px){
+  .bar-in{flex-wrap:wrap;row-gap:4px}
+  .bar .back{white-space:normal}
+  body{overflow-wrap:break-word}
+  main table{display:block;overflow-x:auto}
+}
